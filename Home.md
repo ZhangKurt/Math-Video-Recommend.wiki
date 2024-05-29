@@ -8,7 +8,7 @@ Welcome to the Math-Video-Recommend wiki!
 ***
 3. 几何
 >   * [圆和扇形]
->   [圆周率是怎么计算的](https://www.youtube.com/watch?v=lS1gnJxHPX4)
+>   * [圆周率是怎么计算的](https://www.youtube.com/watch?v=lS1gnJxHPX4)
 
 ***
 4. 三角函数
