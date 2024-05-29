@@ -9,7 +9,7 @@ Welcome to the Math-Video-Recommend wiki!
 >   ## 3.1 圆和扇形
 >   * [圆周率是怎么计算的](https://www.youtube.com/watch?v=lS1gnJxHPX4)
 >   * [圆的面积公式怎么来的？](https://www.youtube.com/watch?v=Br_OQ0Zznz4)
->   *[圆为什么是360度？又和历史有什么关系？](https://www.youtube.com/watch?v=20ep5FpielI)
+>   * [圆为什么是360度？又和历史有什么关系？](https://www.youtube.com/watch?v=20ep5FpielI)
 
 ***
 # **4. 三角函数**
